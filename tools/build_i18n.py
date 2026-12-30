@@ -55,6 +55,9 @@ def build(lang):
         h = h.replace('href="%s/" data-lang="%s"' % (other, other), 'href="%s" data-lang="%s"' % (target, other))
     h = h.replace('<script src="../assets/js/main.js">', '<script src="../assets/js/main.js">')
 
+    # site oficial de resultados no mesmo idioma
+    h = h.replace('virtualsportsresults.com/?lang=pt', 'virtualsportsresults.com/?lang=%s' % lang)
+
     # compartilhamento (WhatsApp, redes): imagem, endereço e idioma de cada versão
     h = h.replace("assets/media/og-capa.jpg", "assets/media/og-capa-%s.jpg" % lang)
     h = h.replace('content="https://www.competicaovirtual.com.br/">', 'content="https://www.competicaovirtual.com.br/%s/">' % lang)

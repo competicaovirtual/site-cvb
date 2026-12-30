@@ -24,6 +24,8 @@ T = {
 "Cases": ("Cases", "Casos", "Références"),
 "Na mídia": ("In the media", "En los medios", "Dans les médias"),
 "Parceiros": ("Partners", "Socios", "Partenaires"),
+"Resultados": ("Results", "Resultados", "Résultats"),
+"Página oficial de resultados": ("Official results page", "Página oficial de resultados", "Page officielle des résultats"),
 "Fale com a gente": ("Contact us", "Hablemos", "Contactez-nous"),
 "Abrir menu": ("Open menu", "Abrir menú", "Ouvrir le menu"),
 

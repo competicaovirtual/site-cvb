@@ -237,6 +237,9 @@ h4{font-size:26px;font-weight:800}
 .ftr__grid{display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
 .ftr__logo{width:152px;height:auto}
 .ftr__mods{color:var(--mute);font-size:14px;max-width:520px;margin-bottom:18px}
+.ftr__results{font-weight:600;font-size:14px;margin-bottom:18px}
+.ftr__results a{color:var(--green2);text-decoration:underline;text-underline-offset:4px}
+.sol__link{margin-top:26px}
 .social{display:flex;gap:12px}
 .social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:all .2s}
 .social a:hover{background:var(--green);border-color:var(--green)}
@@ -314,3 +317,4 @@ h4{font-size:26px;font-weight:800}
 .hdr__nav a,.hdr__nav .btn{white-space:nowrap}
 @media (min-width:1101px) and (max-width:1440px){.hdr__nav{gap:20px;font-size:13px}.hdr__name{display:none}}
 :lang(en) .hero__title,:lang(es) .hero__title,:lang(fr) .hero__title{font-size:clamp(40px,9.2vw,150px);max-width:none}
+@media (min-width:1101px) and (max-width:1240px){.hdr__nav{gap:12px;font-size:12px}.hdr__nav .btn--sm{padding:0 14px;font-size:12px}}
