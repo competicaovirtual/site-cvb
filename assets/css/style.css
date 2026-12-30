@@ -318,3 +318,6 @@ h4{font-size:26px;font-weight:800}
 @media (min-width:1101px) and (max-width:1440px){.hdr__nav{gap:20px;font-size:13px}.hdr__name{display:none}}
 :lang(en) .hero__title,:lang(es) .hero__title,:lang(fr) .hero__title{font-size:clamp(40px,9.2vw,150px);max-width:none}
 @media (min-width:1101px) and (max-width:1240px){.hdr__nav{gap:12px;font-size:12px}.hdr__nav .btn--sm{padding:0 14px;font-size:12px}}
+/* aba RESULTADOS (site oficial de resultados) */
+.hdr__nav a.hdr__results{opacity:1;color:var(--green2);font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.hdr__nav a.hdr__results:hover{color:#fff}
